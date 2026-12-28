@@ -1,7 +1,7 @@
 == Chapter VII.
 
 [.chapter-synopsis]
-* His letter with the two books to Justice Parrel
+* His letter with the two books to Justice Parret
 * Three letters to his wife from the prison
 * All the goods taken from his house and shop while in prison
 * To the Sessions at Newbury and recommitted for not swearing
@@ -32,7 +32,7 @@ These books I enclosed in a sheet of paper, and wrote therein as followeth:
 --
 
 [.salutation]
-Justice Pareet,
+Justice Parret,
 
 Having an understanding of some late rigorous proceedings
 against some of thy honest neighbours,
@@ -79,7 +79,7 @@ My dear Wife,
 The dear and tender salutation of my endeared love truly reaches unto thee,
 wishing and praying above all things,
 for thy preservation and establishment in the precious Truth with my own soul,
-that we may pass the time of our pilgrimage here according the will of our God,
+that we may pass the time of our pilgrimage here according to the will of our God,
 and faithfully finish that testimony which he hath given us to bear,
 to the laying down of our heads in peace forever, where the wicked cease from troubling,
 and where the weary are at rest;
@@ -128,13 +128,13 @@ let her read the first book of Chronicles and Nehemiah over again.
 
 ====
 
-[.signed-section-context-close]
-Reading Jail, 4th of First month, 1684.
-
 --
 
 [.embedded-content-document.letter]
 --
+
+[.signed-section-context-open]
+Reading Jail, 4th of First month, 1684.
 
 [.salutation]
 Dear Wife,
@@ -159,7 +159,7 @@ the patten-making, which he appeared to follow in prison,
 as there are orders to bring him "`leather, irons, and rivets.`"
 He also wanted "`some line to make a cord for a bed.`"]
 
-So with my dear love once more to thee, and J to E. L., G. A., and M. R.,
+So with my dear love once more to thee, and to E. L., G. A., and M. R.,
 and all the rest of Friends as if named,
 to S. A. and the children whom I desire may take heed and do well.
 
@@ -169,13 +169,13 @@ I remain thy dear husband,
 [.signed-section-signature]
 O+++.+++ S.
 
-[.signed-section-context-close]
-11th of First month, 1684.
-
 --
 
 [.embedded-content-document.letter]
 --
+
+[.signed-section-context-open]
+11th of First month, 1684.
 
 [.salutation]
 Dear Wife.
@@ -224,7 +224,7 @@ O+++.+++ S.
 
 --
 
-But to proceed, while I was now in prison, these two wicked imformers,
+But to proceed, while I was now in prison, these two wicked informers,
 Thomas Welman and Angel Smith, having before sworn against me,
 for having been at many meetings, procured warrants from Humphry Hyde,
 (called a justice) to levy above a hundred pounds on my goods.
@@ -300,7 +300,7 @@ as the statute describes them to be for whom this oath was provided;
 for the title of the Act is,
 An Act for the better Discovering and Repressing Popish Recusants;
 and the preamble of it is to this purpose,
-that whereas many Jesuits`' seminaries and popish priests,
+that whereas many Jesuits, seminaries and popish priests,
 the better to hide their treacherous designs, and to cover their false hearts,
 do sometimes repair to church, etc., and as an instance of their treachery,
 mentions the gunpowder plot;
@@ -474,13 +474,13 @@ I remain thy dear husband,
 [.signed-section-signature]
 O+++.+++ S.
 
-[.signed-section-context-close]
-Reading Jail, 13th of Fourth month, 1684.
-
 --
 
 [.embedded-content-document.letter]
 --
+
+[.signed-section-context-open]
+Reading Jail, 13th of Fourth month, 1684.
 
 [.salutation]
 Dear Wife,
@@ -732,7 +732,7 @@ because there is an act since made, in the 13th and 14th of this king`'s reign,
 purposely against us;
 wherein are penalties provided for such as refuse to swear in any case.
 And if the imposing the oath of allegiance had, in the judgment of the lawmakers,
-being applicable to us,
+been applicable to us,
 then would the introducing of this latter statute have been altogether superfluous.
 I do not mention this latter statute as desiring its execution:
 but would rather it were repealed.`"
@@ -759,7 +759,7 @@ viz. not in spiritual or religious things, but in civil or temporal matters;
 and that therefore, our keeping up our meetings for the worship of God,
 though forbidden by law, is no breach of our allegiance to the king,
 any more than the primitive Christians,
-and the early protestants and martyrs keeping up the irreligious meetings,
+and the early protestants and martyrs keeping up their religious meetings,
 contrary to law, was a breach of their allegiance to their respective princes; I say,
 before I could answer, the chairman interposing said, "`Come, pray let us know,
 whether you will take the oath of allegiance or not; for we have a great deal to do.`"
@@ -838,7 +838,7 @@ are you guilty of this indictment or not guilty?`"
 
 I said, "`I desire to be answered one question.`"
 
-"`What is that,`" said the chairman?
+"`What is that?`" said the chairman.
 
 "`Is this,`" said I,
 "`the same indictment we shall have when we come to trial next sessions,
@@ -1005,8 +1005,8 @@ for it is but a little time and the separation will
 be made to the right hand or to the left;
 and the righteous Judge will account what is done
 against his people as done against himself.
-And when that dreadful sentence.
-Go ye cursed, shall be pronounced, the pretence of laws or human authority,
+And when that dreadful sentence,
+"`Go ye cursed,`" shall be pronounced, the pretence of laws or human authority,
 can neither reverse it nor excuse from it.
 
 Therefore I entreat thee to consider, and be advised in time,
@@ -1079,7 +1079,7 @@ art the most busybody in this bad business.
 For although thy brother Hide, and sometimes one justice more,
 may be present at your petty sessions,
 yet it is thou that takest upon thee to be speaker, and the rest being passive,
-thou earnest on matters according to thy own will;
+thou carriest on matters according to thy own will;
 so that we can do no other than give every one his due,
 and lay the propagating and managing of these bad proceedings at thy door.
 
