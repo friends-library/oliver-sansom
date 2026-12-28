@@ -9,7 +9,7 @@
 * Thoughts of removal from Boxford
 * Letter to the new Priest
 * Two letters to his wife
-* Sufferings by the priests widow
+* Sufferings by the priest`'s widow
 * Letter to her
 * Continued troubles
 * Two letters to the Mayor of Newbury
@@ -24,7 +24,7 @@ whose name was John Wightwick.
 --
 
 [.blurb]
-=== An account of the proceedings of Priest Anderton, and his man, Lodowick Yeomans, or the tithe of my master Oliver Sansom`'s living, while he was kept a close prisoner, in the year 1670.
+=== An account of the proceedings of Priest Anderton, and his man, Lodowick Yeomans, for the tithe of my master Oliver Sansom`'s living, while he was kept a close prisoner, in the year 1670.
 
 About the middle of the fourth month, we having made our hay,
 Lodowick Yeomans with James Basford and his man came
@@ -316,7 +316,7 @@ footnote:[The King`'s patent or pardon is referred to in [.book-title]#The Chris
 etc. of George Whitehead#, and a copy of it given at page 351 of vol.
 8th of Friends`' Library.
 The original contains the names of 491 Friends,
-most of whom had long laid prison and were now to be liberated;
+most of whom had long laid in prison and were now to be liberated;
 amongst them are Thomas Curtis, Christopher Cheeseman, Samuel Burgis,
 Oliver Sansom and others, whose names appear in these pages.]
 to suspend the penal laws;
@@ -568,7 +568,7 @@ and thou mayest also see and know in thy own conscience,
 that the Lord never sent thee nor ever called thee to that ministry.
 And therefore how canst thou expect to profit the people
 at all or to turn any of them from their evil ways;
-seeing thou standest not in the counsel of God, dost cause the people to err,
+seeing thou standest not in the counsel of God, but dost cause the people to err,
 and the hands of evil doers are strengthened by thee to go on in wickedness?
 For thou makest thyself vain and spendest thy precious time in card-playing and the like;
 and then bringest Scripture to justify thy practices therein.
@@ -647,7 +647,7 @@ under the pretence of the breach of a law,
 by their persecutors.
 And know this, that it is by the Spirit of the Lord that I am raised up,
 to stand a witness for him against thy ways and practices;
-and unto Him I commit my I cause,
+and unto Him I commit my cause,
 who alone is able to preserve me and keep me in well-doing, unto the end of my days.
 
 So in the coolness of thy spirit I desire thee to consider of what I have here written;
@@ -933,6 +933,7 @@ which was returned __"`Non est inventus`"__^
 footnote:[Latin: __he or she has not been found__--the return of a sheriff
 on a writ or process when the defendant or person to be served or
 arrested is not found in the jurisdiction.]
+by John Anderton;
 who got the sergeant to set his hand to it as his return,
 not knowing that it was an execution,
 but thought it had been a __"`Scire facias;`"__^
